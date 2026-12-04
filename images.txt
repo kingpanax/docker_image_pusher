@@ -1,2 +1,1 @@
-ghcr.io/karakeep-app/karakeep-chrome:158.0.8127.88-r1
-ghcr.io/karakeep-app/karakeep:0.35.0
+ghcr.io/usagi-org/ai-goofish:49fe2b318dc43bb1aea2ad4084b6a8d574781aee
