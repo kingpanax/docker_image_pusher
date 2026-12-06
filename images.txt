@@ -1,1 +1,1 @@
-ghcr.io/linguo2625469/workbuddy2api-panel:sha-73a7560
+smanx/deepseek-harness:0.2.2-rc.5
