@@ -1,1 +1,1 @@
-ghcr.io/usagi-org/ai-goofish:49fe2b318dc43bb1aea2ad4084b6a8d574781aee
+ghcr.io/linguo2625469/workbuddy2api-panel:sha-73a7560
