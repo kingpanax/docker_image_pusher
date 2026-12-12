@@ -1,1 +1,1 @@
-ghcr.io/margrop/wrong-notebook:2026.12
+ghcr.io/jeffvli/feishin:1.17
