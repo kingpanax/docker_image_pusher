@@ -1,1 +1,2 @@
-ghcr.io/red5d/docker-autocompose:latest
+ghcr.io/karakeep-app/karakeep:0.36.0
+ghcr.io/karakeep-app/karakeep-chrome:158.0.8127.88-r2
