@@ -1,2 +1,1 @@
-ghcr.io/karakeep-app/karakeep:0.36.0
-ghcr.io/karakeep-app/karakeep-chrome:158.0.8127.88-r2
+--platform=linux/arm64 ghcr.io/mhsanaei/3x-ui:v3.12.0
