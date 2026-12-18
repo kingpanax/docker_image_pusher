@@ -1,1 +1,1 @@
-ghcr.io/margrop/wrong-notebook:2026.12.18
+ghcr.io/poemmisty/cfdata-web:v2.0.2
