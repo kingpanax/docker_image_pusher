@@ -1,1 +1,1 @@
-ghcr.io/misakano7545/workbuddy2api-panel:2026.12.19.1002
+ghcr.io/misakano7545/traework2api-panel:sha-55ddc70
