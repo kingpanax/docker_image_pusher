@@ -1,2 +1,1 @@
-ghcr.io/poemmisty/cfdata-web:v2.0.3
 ghcr.io/misakano7545/workbuddy2api-panel:2026.12.19.1002
