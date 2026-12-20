@@ -1,1 +1,1 @@
-ghcr.io/rozumek29/releasewatcher:1.10
+ghcr.io/home-assistant/home-assistant:2026.12.3
