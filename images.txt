@@ -1,1 +1,1 @@
-ghcr.io/misakano7545/traework2api-panel:sha-55ddc70
+ghcr.io/rozumek29/releasewatcher:1.10
