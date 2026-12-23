@@ -1,1 +1,1 @@
-ghcr.io/margrop/wrong-notebook:2026.12.20
+--platform=linux/arm64 ghcr.io/mhsanaei/3x-ui:v3.13.0
