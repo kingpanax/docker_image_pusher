@@ -1,1 +1,1 @@
-ghcr.io/misakano7545/workbuddy2api-panel:2026.12.23.2316
+ghcr.io/stirling-tools/stirling-pdf:3.6.2
