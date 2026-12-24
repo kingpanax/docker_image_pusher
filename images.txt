@@ -1,1 +1,1 @@
---platform=linux/arm64 ghcr.io/mhsanaei/3x-ui:v3.13.0
+ghcr.io/misakano7545/workbuddy2api-panel:2026.12.23.2316
