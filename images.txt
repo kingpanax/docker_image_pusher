@@ -1,1 +1,1 @@
-ghcr.io/misakano7545/workbuddy2api-panel:2026.12.27.2326
+ghcr.io/misakano7545/workbuddy2api-panel:2026.12.28.1626
