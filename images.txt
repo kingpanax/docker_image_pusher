@@ -1,1 +1,1 @@
-ghcr.io/margrop/wrong-notebook:2026.12.26
+ghcr.io/misakano7545/workbuddy2api-panel:2026.12.27.2326
